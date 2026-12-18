@@ -1,0 +1,155 @@
+[
+  {
+    "invoice_number": "ACME-20260001",
+    "po_number": "PO-4517",
+    "invoice_date": "2026-03-08",
+    "currency": "USD",
+    "vendor_name": "Acme Industrial Supplies",
+    "line_items": [
+      {
+        "description": "Gasket set",
+        "quantity": 1,
+        "unit_price": "77.37"
+      }
+    ],
+    "tax": "5.31",
+    "total": "82.68",
+    "pdf_path": "pdfs/ACME-20260001.pdf",
+    "_kind": "valid"
+  },
+  {
+    "invoice_number": "ACME-20260002",
+    "po_number": "PO-4504",
+    "invoice_date": "2026-03-17",
+    "currency": "USD",
+    "vendor_name": "Acme Industrial Supplies",
+    "line_items": [
+      {
+        "description": "Pallet wrap",
+        "quantity": 35,
+        "unit_price": "78.54"
+      },
+      {
+        "description": "Welding rods",
+        "quantity": 10,
+        "unit_price": "38.49"
+      }
+    ],
+    "tax": "13",
+    "total": "3146.80",
+    "pdf_path": "pdfs/ACME-20260002.pdf",
+    "_kind": "valid"
+  },
+  {
+    "invoice_number": "ACME-20260003",
+    "po_number": "PO-4523",
+    "invoice_date": "2026-03-19",
+    "currency": "USD",
+    "vendor_name": "Acme Industrial Supplies",
+    "line_items": [
+      {
+        "description": "Hex bolts M8",
+        "quantity": 5,
+        "unit_price": "26.61"
+      },
+      {
+        "description": "Gasket set",
+        "quantity": 3,
+        "unit_price": "49.85"
+      },
+      {
+        "description": "Hex bolts M8",
+        "quantity": 18,
+        "unit_price": "77.95"
+      },
+      {
+        "description": "Gasket set",
+        "quantity": 25,
+        "unit_price": "70.44"
+      }
+    ],
+    "tax": "8.08",
+    "total": "3454.78",
+    "pdf_path": "pdfs/ACME-20260003.pdf",
+    "_kind": "valid"
+  },
+  {
+    "invoice_number": "ACME-20260004",
+    "po_number": "PO-9999",
+    "invoice_date": "2026-03-13",
+    "currency": "USD",
+    "vendor_name": "Acme Industrial Supplies",
+    "line_items": [
+      {
+        "description": "Safety gloves",
+        "quantity": 24,
+        "unit_price": "16.46"
+      },
+      {
+        "description": "Hex bolts M8",
+        "quantity": 9,
+        "unit_price": "81.58"
+      },
+      {
+        "description": "Hydraulic hose 2m",
+        "quantity": 17,
+        "unit_price": "71.96"
+      },
+      {
+        "description": "Bearings 6204",
+        "quantity": 27,
+        "unit_price": "83.6"
+      }
+    ],
+    "tax": "17.06",
+    "total": "4626.84",
+    "pdf_path": "pdfs/ACME-20260004.pdf",
+    "_kind": "unknown_po"
+  },
+  {
+    "invoice_number": "ACME-20260005",
+    "po_number": "PO-4527",
+    "invoice_date": "2026-03-11",
+    "currency": "USD",
+    "vendor_name": "Acme Industrial Supplies",
+    "line_items": [
+      {
+        "description": "Filter cartridges",
+        "quantity": 38,
+        "unit_price": "67.27"
+      },
+      {
+        "description": "Gasket set",
+        "quantity": 15,
+        "unit_price": "55.67"
+      },
+      {
+        "description": "Hex bolts M8",
+        "quantity": 18,
+        "unit_price": "27.22"
+      }
+    ],
+    "tax": "14.3",
+    "total": "3905.57",
+    "pdf_path": "pdfs/ACME-20260005.pdf",
+    "_kind": "bad_total"
+  },
+  {
+    "invoice_number": "ACME-20260006",
+    "po_number": "PO-4503",
+    "invoice_date": "2026-03-03",
+    "currency": "USD",
+    "vendor_name": "Acme Industrial Supplies",
+    "line_items": [
+      {
+        "description": "Hydraulic hose 2m",
+        "quantity": 37,
+        "unit_price": "44.25"
+      }
+    ],
+    "tax": "5.83",
+    "total": "1643.08",
+    "pdf_path": "pdfs/ACME-20260006.pdf",
+    "_kind": "valid"
+  }
+]
