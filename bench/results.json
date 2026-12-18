@@ -1,0 +1,154 @@
+[
+  {
+    "valid": 32,
+    "filed_once": 32,
+    "duplicates": 0,
+    "missing": 0,
+    "invalid_filed": 0,
+    "faults": {
+      "requests": 391,
+      "errors_before": 0,
+      "errors_after": 0,
+      "modals": 0,
+      "expired_sessions": 0,
+      "slow": 0
+    },
+    "profile": "clean",
+    "seed": 0,
+    "bot": "naive",
+    "seconds": 78.7
+  },
+  {
+    "valid": 32,
+    "filed_once": 32,
+    "duplicates": 0,
+    "missing": 0,
+    "invalid_filed": 0,
+    "faults": {
+      "requests": 305,
+      "errors_before": 0,
+      "errors_after": 0,
+      "modals": 0,
+      "expired_sessions": 0,
+      "slow": 0
+    },
+    "profile": "clean",
+    "seed": 0,
+    "bot": "robust",
+    "seconds": 69.2
+  },
+  {
+    "valid": 32,
+    "filed_once": 30,
+    "duplicates": 0,
+    "missing": 2,
+    "invalid_filed": 0,
+    "faults": {
+      "requests": 500,
+      "errors_before": 1,
+      "errors_after": 0,
+      "modals": 32,
+      "expired_sessions": 0,
+      "slow": 101
+    },
+    "profile": "bad day",
+    "seed": 1,
+    "bot": "naive",
+    "seconds": 312.5
+  },
+  {
+    "valid": 32,
+    "filed_once": 32,
+    "duplicates": 0,
+    "missing": 0,
+    "invalid_filed": 0,
+    "faults": {
+      "requests": 355,
+      "errors_before": 0,
+      "errors_after": 0,
+      "modals": 31,
+      "expired_sessions": 7,
+      "slow": 63
+    },
+    "profile": "bad day",
+    "seed": 1,
+    "bot": "robust",
+    "seconds": 105.4
+  },
+  {
+    "valid": 32,
+    "filed_once": 29,
+    "duplicates": 2,
+    "missing": 1,
+    "invalid_filed": 0,
+    "faults": {
+      "requests": 509,
+      "errors_before": 0,
+      "errors_after": 2,
+      "modals": 36,
+      "expired_sessions": 1,
+      "slow": 92
+    },
+    "profile": "bad day",
+    "seed": 2,
+    "bot": "naive",
+    "seconds": 281.2
+  },
+  {
+    "valid": 32,
+    "filed_once": 32,
+    "duplicates": 0,
+    "missing": 0,
+    "invalid_filed": 0,
+    "faults": {
+      "requests": 383,
+      "errors_before": 2,
+      "errors_after": 0,
+      "modals": 24,
+      "expired_sessions": 8,
+      "slow": 79
+    },
+    "profile": "bad day",
+    "seed": 2,
+    "bot": "robust",
+    "seconds": 118.4
+  },
+  {
+    "valid": 32,
+    "filed_once": 21,
+    "duplicates": 15,
+    "missing": 0,
+    "invalid_filed": 0,
+    "faults": {
+      "requests": 540,
+      "errors_before": 0,
+      "errors_after": 16,
+      "modals": 0,
+      "expired_sessions": 0,
+      "slow": 0
+    },
+    "profile": "error after save",
+    "seed": 1,
+    "bot": "naive",
+    "seconds": 103.6
+  },
+  {
+    "valid": 32,
+    "filed_once": 32,
+    "duplicates": 0,
+    "missing": 0,
+    "invalid_filed": 0,
+    "faults": {
+      "requests": 305,
+      "errors_before": 0,
+      "errors_after": 12,
+      "modals": 0,
+      "expired_sessions": 0,
+      "slow": 0
+    },
+    "profile": "error after save",
+    "seed": 1,
+    "bot": "robust",
+    "seconds": 75.7
+  }
+]
