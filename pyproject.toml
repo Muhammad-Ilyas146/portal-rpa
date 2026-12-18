@@ -1,0 +1,39 @@
+[project]
+name = "portal-rpa"
+version = "0.1.0"
+description = "Playwright bot that submits invoices to a supplier portal with no API: idempotent, resumable, with evidence on failure"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "playwright>=1.45",
+    "pydantic>=2.7",
+]
+
+[project.scripts]
+portal-rpa = "portal_rpa.cli:main"
+
+[project.optional-dependencies]
+portal = ["fastapi>=0.115", "uvicorn>=0.30", "python-multipart>=0.0.9"]
+dev = ["portal-rpa[portal]", "pytest>=8.2", "ruff>=0.5", "httpx>=0.27"]
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["B008"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["portal_rpa", "mock_portal", "bench"]
